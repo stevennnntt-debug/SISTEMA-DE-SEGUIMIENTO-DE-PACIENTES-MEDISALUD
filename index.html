@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema Integral de Seguimiento de Pacientes – MedíSalud</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- PORTADA -->
+<section id="portada" class="portada">
+    <h1>🏥 Hospital MedíSalud</h1>
+    <p>Cuidamos tu salud con tecnología, seguridad y confianza</p>
+    <button onclick="iniciarSistema()">Comenzar</button>
+</section>
+
+<!-- SISTEMA -->
+<section id="sistema" style="display:none;">
+
+<header class="header">
+    <h2>Sistema Integral de Seguimiento de Pacientes Hospitalizados</h2>
+</header>
+
+<div class="container">
+
+    <!-- BUSQUEDA -->
+    <div class="busqueda-card">
+        <h3>🔍 Consulta de Pacientes Hospitalizados</h3>
+        <input type="text" id="codigoBuscar" placeholder="Ingrese código del paciente (Ej: P001)">
+        <button onclick="consultarPaciente()">Consultar Información</button>
+    </div>
+
+    <div id="resultado" class="resultado-card"></div>
+
+    <!-- REGISTRO -->
+    <div class="registro-card">
+        <h3>📝 Registro de Pacientes (Acceso Médico)</h3>
+
+        <input type="password" id="codigoMedico" placeholder="Código de autorización médica">
+
+        <form id="formRegistro">
+            <input type="text" id="r_codigo" placeholder="Código del paciente (Ej: P011)">
+            <input type="text" id="r_nombre" placeholder="Nombre completo">
+            <input type="number" id="r_edad" placeholder="Edad">
+            <input type="text" id="r_diagnostico" placeholder="Diagnóstico médico">
+            <input type="text" id="r_estado" placeholder="Estado de salud">
+            <input type="text" id="r_medico" placeholder="Médico responsable">
+            <input type="text" id="r_visita" placeholder="Horario de visita">
+            <input type="text" id="r_restricciones" placeholder="Restricciones médicas">
+
+            <button type="button" onclick="verificarYRegistrar()">Registrar Paciente</button>
+        </form>
+    </div>
+
+</div>
+
+<footer class="footer">
+    <p>Hospital MedíSalud © 2026 – Sistema Web Hospitalario</p>
+</footer>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
